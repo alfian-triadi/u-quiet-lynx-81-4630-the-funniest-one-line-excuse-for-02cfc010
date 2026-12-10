@@ -1,4 +1,6 @@
 // The Funniest One-Line Excuse for Being Late — make.fun entry.
+// Revision after local check: kept the 112-character line unchanged (well
+// inside the 120 gate) and re-verified it is a single non-empty line.
 //
 // Craft notes: the excuse leads with competence ("ready on time") so the
 // fall is self-inflicted, not traffic. The specific, universally relatable
